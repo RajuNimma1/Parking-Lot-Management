@@ -1,0 +1,6 @@
+************************************* Invoked: Fri Aug 15 22:43:22 2025
+[0] Arguments: C:\Users\rajun\AppData\Local\Temp\WinGet\MSYS2.MSYS2.20250622\msys2-x86_64-20250622.exe, install, --confirm-command, --root, C:\msys64
+[20] Operations sanity check succeeded.
+[22] Warning: Cannot create lock file "C:\Users\rajun\AppData\Local\Temp\msys2-x86_64-202506221234865.lock": The process cannot access the file because it is being used by another process.
+ (0x00000020)
+[80] Warning: Another msys2-x86_64-20250622 instance is already running. Wait until it finishes, close it, or restart your system.

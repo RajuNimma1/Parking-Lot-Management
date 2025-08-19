@@ -1,0 +1,10 @@
+----- Parking Receipt -----
+Date          : 2025-08-13
+Vehicle Number: TS27D6045
+Vehicle Type  : car
+VIP Member    : No
+Slot Number   : 3
+Entry Time    : 12:00
+Exit Time     : 19:30
+Duration (hrs): 7.50
+Charges       : Rs. 375.00

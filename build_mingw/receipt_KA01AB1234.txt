@@ -1,0 +1,10 @@
+----- Parking Receipt -----
+Date          : 2025-08-13
+Vehicle Number: KA01AB1234
+Vehicle Type  : car
+VIP Member    : No
+Slot Number   : 3
+Entry Time    : 10:00
+Exit Time     : 11:30
+Duration (hrs): 1.50
+Charges       : Rs. 90.00

@@ -1,0 +1,100 @@
+Start testing: Aug 13 14:07 India Standard Time
+----------------------------------------------------------
+1/4 Testing: time_tests
+1/4 Test: time_tests
+Command: "C:/Users/Raju/vinay/build_mingw/test_time.exe"
+Directory: C:/Users/Raju/vinay/build_mingw
+"time_tests" start time: Aug 13 14:07 India Standard Time
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"time_tests" end time: Aug 13 14:07 India Standard Time
+"time_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/4 Testing: utils_tests
+2/4 Test: utils_tests
+Command: "C:/Users/Raju/vinay/build_mingw/test_utils.exe"
+Directory: C:/Users/Raju/vinay/build_mingw
+"utils_tests" start time: Aug 13 14:07 India Standard Time
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"utils_tests" end time: Aug 13 14:07 India Standard Time
+"utils_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/4 Testing: parkinglot_tests
+3/4 Test: parkinglot_tests
+Command: "C:/Users/Raju/vinay/build_mingw/test_parkinglot.exe"
+Directory: C:/Users/Raju/vinay/build_mingw
+"parkinglot_tests" start time: Aug 13 14:07 India Standard Time
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"parkinglot_tests" end time: Aug 13 14:07 India Standard Time
+"parkinglot_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/4 Testing: negative_values_tests
+4/4 Test: negative_values_tests
+Command: "C:/Users/Raju/vinay/build_mingw/test_negative_values.exe"
+Directory: C:/Users/Raju/vinay/build_mingw
+"negative_values_tests" start time: Aug 13 14:07 India Standard Time
+Output:
+----------------------------------------------------------
+Running negative value tests...
+Test 1: Testing negative capacity...
+✓ Negative capacity test passed (accepted without exception)
+Test 2: Testing zero capacity...
+✓ Zero capacity test passed (accepted without exception)
+Test 3: Testing negative rates...
+✓ Negative rates test passed (rates accepted but may cause issues)
+Test 4: Testing negative VIP slot range...
+✓ Negative VIP range test passed (range accepted but may cause issues)
+Test 5: Testing invalid VIP range (start > end)...
+✓ Invalid VIP range test passed (range accepted but may cause issues)
+Test 6: Testing negative time values...
+✓ Negative time values test passed
+Test 7: Testing invalid time format...
+✓ Invalid time format test passed
+Test 8: Testing empty time string...
+✓ Empty time string test passed
+Test 9: Testing malformed time string...
+✓ Malformed time string test passed (behavior depends on std::stoi)
+Test 10: Testing allocation edge cases...
+✓ Negative slot release test passed
+Test 11: Testing invalid vehicle type...
+✓ Invalid vehicle type test passed
+Test 12: Testing empty vehicle number...
+✓ Empty vehicle number test passed
+Test 13: Testing negative time difference...
+✓ Negative time difference test passed
+Test 14: Testing boundary time values...
+✓ Boundary time values test passed
+Test 15: Testing Utils with empty string...
+✓ Utils empty string test passed
+Test 16: Testing behavior with negative capacity...
+✓ Negative capacity behavior test passed
+Test 17: Testing behavior with zero capacity...
+✓ Zero capacity behavior test passed
+
+🎉 All negative value tests passed successfully!
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"negative_values_tests" end time: Aug 13 14:07 India Standard Time
+"negative_values_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Aug 13 14:07 India Standard Time
